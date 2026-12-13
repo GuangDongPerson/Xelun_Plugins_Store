@@ -5,6 +5,7 @@
       "entry": "com.daoke.snddev.SoundDeviceAgent",
       "author": "RareKoKo",
       "release": "https://github.com/GuangDongPerson/SoundDeviceSelector-blc-lc/releases/latest",
+      "minLauncher": "2.4.0",
       "description": {
         "en": "Picks the Aduio output equipments from chat with /snd, follows the Windows default endpoint on its own, and switches without reloading the game or the resource pack.",
         "zh-CN": "在游戏里用 /snd 选择音频输出设备，自动跟随 Windows 默认设备，不用重启游戏或切材质包就能切音频输出设备。"
