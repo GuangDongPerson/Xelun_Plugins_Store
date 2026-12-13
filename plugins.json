@@ -1,13 +1,13 @@
 {
   "plugins": [
     {
-      "id": "sound-device-selector",
       "name": "Sound Device Selector",
-      "author": "RareKoKo",
+      "entry": "com.daoke.snddev.SoundDeviceAgent",
+      "author": "GuangDongPerson",
       "release": "https://github.com/GuangDongPerson/SoundDeviceSelector-blc-lc/releases/latest",
       "description": {
-        "en": "Switches the game between speaker and headset without restarting it.",
-        "zh-CN": "不用重启游戏就能在扬声器和耳机之间切换。"
+        "en": "Picks the OpenAL output endpoint from chat with /snd, follows the Windows default endpoint on its own, and switches without reloading the game or the resource pack.",
+        "zh-CN": "在游戏里用 /snd 选 OpenAL 输出设备，自动跟随 Windows 默认设备，切换时不用重载游戏或资源包。"
       }
     }
   ]
