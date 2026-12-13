@@ -1,1 +1,14 @@
-Plugin Store is coming soon! / 插件商店即将到来！
+{
+  "plugins": [
+    {
+      "id": "sound-device-selector",
+      "name": "Sound Device Selector",
+      "author": "GuangDongPerson",
+      "release": "https://github.com/GuangDongPerson/SoundDeviceSelector-blc-lc/releases/latest",
+      "description": {
+        "en": "Switches the game between speaker and headset without restarting it.",
+        "zh-CN": "不用重启游戏就能在扬声器和耳机之间切换。"
+      }
+    }
+  ]
+}
