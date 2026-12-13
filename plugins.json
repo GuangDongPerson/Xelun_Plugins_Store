@@ -3,7 +3,7 @@
     {
       "id": "sound-device-selector",
       "name": "Sound Device Selector",
-      "author": "GuangDongPerson",
+      "author": "RareKoKo",
       "release": "https://github.com/GuangDongPerson/SoundDeviceSelector-blc-lc/releases/latest",
       "description": {
         "en": "Switches the game between speaker and headset without restarting it.",
