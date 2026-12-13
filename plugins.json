@@ -3,7 +3,7 @@
     {
       "name": "Sound Device Selector",
       "entry": "com.daoke.snddev.SoundDeviceAgent",
-      "author": "GuangDongPerson",
+      "author": "RareKoKo",
       "release": "https://github.com/GuangDongPerson/SoundDeviceSelector-blc-lc/releases/latest",
       "description": {
         "en": "Picks the OpenAL output endpoint from chat with /snd, follows the Windows default endpoint on its own, and switches without reloading the game or the resource pack.",
