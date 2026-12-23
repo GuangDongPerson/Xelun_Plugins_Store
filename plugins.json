@@ -10,6 +10,17 @@
         "en": "Picks the Aduio output equipments from chat with /snd, follows the Windows default endpoint on its own, and switches without reloading the game or the resource pack.",
         "zh-CN": "在游戏里用 /snd 选择音频输出设备，自动跟随 Windows 默认设备，不用重启游戏或切材质包就能切音频输出设备。"
       }
+    },
+    {
+      "name": "Badlion Screenshot COPY fix",
+      "entry": "com.xelun.badlioncopy.CopyPlugin",
+      "author": "RareKoKo",
+      "release": "https://github.com/GuangDongPerson/Badlion-Screenshot-COPY-fix/releases/tag/v1.0.1",
+      "minLauncher": "2.1.5",
+      "description": {
+        "en": "Fixes the Badlion Client screenshot [COPY] action by writing screenshots directly to the system clipboard inside the game JVM, without PowerShell or Xelun's Electron host.",
+        "zh-CN": "修复 Badlion Client 截图的 [COPY] 功能不可用问题：直接在游戏 JVM 内将截图写入系统剪贴板，不启动 PowerShell，也不依赖 Xelun 的 Electron 宿主。"
+      }
     }
   ]
 }
